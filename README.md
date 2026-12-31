@@ -4,7 +4,7 @@ I'm a **Software Engineer II at Thales**, working on distributed systems, develo
 
 I like figuring out how things work under the hood. Most of my side projects start with a problem I've run into myself, so I'm usually their first user.
 
-[Portfolio](https://priyansh-15.github.io/) · [Résumé](https://github.com/Priyansh-15/priyansh-15.github.io/blob/master/Priyansh_Sharma_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/priyansh-sharma-bb4095216/) · [Email](mailto:15priyansh13.2001@gmail.com)
+[Portfolio](https://priyansh-15.github.io/) · [Résumé](https://drive.google.com/file/d/1eQ1Kpk4iCxpiRDX51FEXSFa7egDshbyl/view) · [LinkedIn](https://www.linkedin.com/in/priyansh-sharma-bb4095216/) · [Email](mailto:15priyansh13.2001@gmail.com)
 
 ## What I'm building
 
