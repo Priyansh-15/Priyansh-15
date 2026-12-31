@@ -18,6 +18,19 @@ Hi, I'm ***[Priyansh Sharma](https://priyansh-15.github.io/)***, 😀 an ***Enth
  &emsp;&emsp; ○&emsp;Achieved an ***impressive worldwide ranking across diverse global online coding competitions***. Check them out [here](https://linktr.ee/priyansh_achievement_and_certi)  🙃 !!<br>
  &emsp;&emsp; ○&emsp;Beside's this, ***I love watching F1 🏎️.***<br>
 
+## Projects I'm building
+
+I work on backend systems, developer tools and applied AI. Each project below has a small example you can run locally, tests and a plan for the next experiment.
+
+| Project | What you can reproduce today |
+| --- | --- |
+| [LeapCue](https://github.com/Priyansh-15/LeapCue) | See four job listings resolve to two openings, then apply to one in a simulation and watch all its copies disappear. |
+| [DevBrain](https://github.com/Priyansh-15/devbrain) | Find relevant code with BM25 and inspect a question that keyword search misses. |
+| [TraceLens](https://github.com/Priyansh-15/tracelens) | Replay two successful checkouts and account for 140 ms of extra latency. |
+| [ThenTree](https://github.com/Priyansh-15/thentree) | See how a dated correction changes a verified result while preserving the earlier answer. |
+| [Dayforth](https://github.com/Priyansh-15/dayforth) | Fit 75 minutes of study into two windows where taking the first full hour fails. |
+| [SolveSync](https://github.com/Priyansh-15/solvesync) | Turn a coding attempt into a study note and preserve a handwritten edit during re-export. |
+
 <hr>
 
 ***<img height="30" src="Resources/Images/SocialLinks/cv.png?raw=true"> My resume : <a href="https://drive.google.com/file/d/1eQ1Kpk4iCxpiRDX51FEXSFa7egDshbyl/view?usp=share_link" target="_blank">https:/drive.google.com/priyansh_resume.com</a>***
