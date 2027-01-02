@@ -45,6 +45,6 @@ In college, I built [Steganography Tools](https://github.com/Priyansh-15/Stegano
 
 Outside work, I follow Formula 1 and solve contest problems in **C++**. My accepted code rarely tells me where I got stuck, so I’m building SolveSync to keep [the mistake alongside the solution](https://github.com/Priyansh-15/solvesync/blob/main/P101.md).
 
-[Contest results](https://priyansh-15.github.io/achievements/#record) · [Codeforces](https://codeforces.com/profile/Priyansh.15) · [LeetCode](https://leetcode.com/u/Priyansh_15/)
+[Contest results](https://priyansh-15.github.io/achievements/#record) · [Codeforces](https://codeforces.com/profile/Priyansh_15) · [LeetCode](https://leetcode.com/u/Priyansh_15/) · [All coding profiles](https://priyansh-15.github.io/coding-profiles/)
 
 If you're working on code search or debugging a tricky retry, [I'd love to compare notes](mailto:15priyansh13.2001@gmail.com).
